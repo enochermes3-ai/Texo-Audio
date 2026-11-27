@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Texto a Audio</string>
+    <string name="hint">Escribe o pega tu texto aquí…</string>
+    <string name="speak">▶ Reproducir</string>
+    <string name="stop">■ Detener</string>
+    <string name="save">💾 Guardar como audio</string>
+    <string name="speed">Velocidad</string>
+    <string name="pitch">Tono</string>
+</resources>
